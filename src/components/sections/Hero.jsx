@@ -74,7 +74,7 @@ Please arrange a free site survey and contact me for further details.
   return (
     <section
       id="home"
-      className="relative overflow-hidden bg-[#05291f] pt-28 text-white sm:pt-32 lg:pt-26"
+      className="relative overflow-hidden bg-[#05291f] pt-18 text-white sm:pt-32 lg:pt-26"
     >
       {/* Background Image */}
       <div
