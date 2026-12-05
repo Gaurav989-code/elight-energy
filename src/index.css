@@ -7,18 +7,32 @@
   --font-body: "DM Sans", sans-serif;
 }
 
+/* Global performance and layout */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 html {
-  scroll-behavior: smooth;
+  scroll-behavior: auto;
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
   margin: 0;
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: clip;
   font-family: var(--font-body);
   background: #ffffff;
   color: #10251c;
   -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
+/* Typography */
 h1,
 h2,
 h3,
@@ -28,10 +42,38 @@ h6 {
   font-family: var(--font-heading);
 }
 
-* {
-  box-sizing: border-box;
+/* Images and media */
+img,
+video,
+iframe {
+  max-width: 100%;
 }
 
+img {
+  height: auto;
+}
+
+/* Form elements */
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+/* Avoid unnecessary browser animation on low-motion devices */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Text selection */
 ::selection {
   background: #c7f442;
   color: #073d2c;

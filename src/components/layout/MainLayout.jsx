@@ -10,7 +10,7 @@ export default function MainLayout() {
 
       <Navbar />
 
-      <main className="">
+      <main className="relative min-w-0">
         <Outlet />
       </main>
 
